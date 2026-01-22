@@ -1,6 +1,6 @@
-# sudo chmod -R 777 ./extra-addons
-# gfar-cpvs-ubk6
-#  odoo scaffold modulo_triste /mnt/extra-addons/
+# sudo chmod -R 777 ./addons
+# b32p-w33z-62nb
+#  odoo scaffold modulo_triste /mnt/addons/
 # http://localhost:8069/web?debug=1
 services:
   web:
@@ -16,7 +16,7 @@ services:
     volumes:
       - odoo-web-data:/var/lib/odoo
       - ./config:/etc/odoo
-      - ./extra-addons:/mnt/extra-addons
+      - ./addons:/mnt/extra-addons
   mydb:
     image: postgres:15
     environment:

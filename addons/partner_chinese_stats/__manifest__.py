@@ -5,10 +5,10 @@
     'summary': "Módulo que permite ver el signo del horóscopo chino",
 
     'description': """
-Este ,ódulo extiende el modelo res_partner añadiendo los siguientes 3 campos a los contactos:
+Este modulo extiende el modelo res_partner anadiendo los siguientes 3 campos a los contactos:
 - Fecha de nacimiento
-- Edad (calculada automáticamente)
-- Signo del horóscopo chino (caclculado automáticamente)
+- Edad (calculada automaticamente)
+- Signo del horóscopo chino (caclculado automaticamente)
     """,
 
     'author': "Empleado sufridor",
