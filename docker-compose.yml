@@ -1,6 +1,7 @@
 # sudo chmod -R 777 ./addons
 # b32p-w33z-62nb
-#  odoo scaffold modulo_triste /mnt/addons/
+# docker exec -it <nombre_contenedor> /bin/bash
+#  odoo scaffold modulo_triste /mnt/extra-addons
 # http://localhost:8069/web?debug=1
 services:
   web:
