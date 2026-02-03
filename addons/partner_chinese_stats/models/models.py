@@ -17,13 +17,46 @@ class partner_chinese_stats(models.Model):
     def _calcular_edad(self):
         for record in self:
             if  record.f_nac:
-                record.edad = 130
+                hoy = datetime.datetime.now()
+                edad_actual =  hoy.year - record.f_nac.year
+                record.edad = edad_actual
+
 
     @api.depends('f_nac')
     def _calcular_chinada(self):
         for record in self:
             if record.f_nac:
-                record.signo_chino = "Sin signo"
+                ano = record.f_nac.year
+                signoNum = ano % 12
+                signo = "Sin signo"
+
+                match (signoNum):
+                    case 0:
+                        signo = "Mono"
+                    case 1:
+                        signo = "Gallo"
+                    case 2:
+                        signo = "Perro"
+                    case 3:
+                        signo = "Cerdo"
+                    case 4:
+                        signo = "Rata"
+                    case 5:
+                        signo = "Buey"
+                    case 6:
+                        signo = "Tigre"
+                    case 7:
+                        signo = "Conejo"
+                    case 8:
+                        signo = "Dragón"
+                    case 9:
+                        signo = "Serpiente"
+                    case 10:
+                        signo = "Caballo"
+                    case 11:
+                        signo = "Cabra"
+
+                record.signo_chino = signo
 
 
 

@@ -1,19 +1,7 @@
 <odoo>
   <data>
-    <!-- explicit list view definition -->
-    <!--
-    <record model="ir.ui.view" id="partner_chinese_stats.list">
-      <field name="name">partner_chinese_stats list</field>
-      <field name="model">partner_chinese_stats.partner_chinese_stats</field>
-      <field name="arch" type="xml">
-        <list>
-          <field name="name"/>
-          <field name="value"/>
-          <field name="value2"/>
-        </list>
-      </field>
-    </record>
-  -->
+
+
     <record model="ir.ui.view" id ="partner_chinese_stats.form">
       <field name="name">partner_chinese_stats form</field>
       <field name="model">res.partner</field>
@@ -76,20 +64,9 @@
         }
       </field>
     </record>
-
-
-
-    <menuitem name="partner_chinese_stats" id="partner_chinese_stats.menu_root"/>
-
-
-    <menuitem name="Menu 1" id="partner_chinese_stats.menu_1" parent="partner_chinese_stats.menu_root"/>
-    <menuitem name="Menu 2" id="partner_chinese_stats.menu_2" parent="partner_chinese_stats.menu_root"/>
-
-
-    <menuitem name="List" id="partner_chinese_stats.menu_1_list" parent="partner_chinese_stats.menu_1"
-              action="partner_chinese_stats.action_window"/>
-    <menuitem name="Server to list" id="partner_chinese_stats" parent="partner_chinese_stats.menu_2"
-              action="partner_chinese_stats.action_server"/>
   -->
+
+
+
   </data>
 </odoo>

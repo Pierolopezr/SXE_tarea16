@@ -1,6 +1,9 @@
 # sudo chmod -R 777 ./addons
+
+#docker exec -it sxe_tarea16-web-1 id odoo
+# docker exec -it sxe_tarea16-web-1 /bin/bash
 # b32p-w33z-62nb
-#  odoo scaffold modulo_triste /mnt/addons/
+# odoo scaffold modulo_triste /mnt/addons/
 # http://localhost:8069/web?debug=1
 services:
   web:
